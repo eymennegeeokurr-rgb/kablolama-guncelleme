@@ -16,77 +16,11 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
-## Sürüm 2026.12.7.1434 — 7 Aralık 2026
+## Sürüm 2026.12.7.1935 — 7 Aralık 2026
 
-Çeşitli iyileştirmeler ve hata düzeltmeleri.
-
----
-
-## Sürüm 2026.12.7.1322 — 7 Aralık 2026
-
-Çeşitli iyileştirmeler ve hata düzeltmeleri.
-
----
-
-## Sürüm 2026.12.7.823 — 7 Aralık 2026
-
-AutoCAD'de elektrik projesi çizen mühendis ve teknikerler için hazırlanmış kapsamlı bir eklenti. Linye çiziminden kablo metrajına, sembol sayımından keşif ve hakedişe kadar tüm işleri **tek bir araçta** toplar. Elle metre ölçmek, tek tek saymak ve ayrı ayrı hesap yapmak yerine; siz çizersiniz, program hesaplar.
-
-## 🆕 Bu sürümdeki başlıca yenilikler
-
-### Dedektör ve yangın algılama
-- Dedektör otomatik yerleşimi baştan yazıldı: alanı kapılardan bölüp duvar, kolon ve şaftları (ASANSÖR / ŞAFT / BOŞLUK) tanır, boş alana **en az sayıda** dedektörü düzenli bir ızgarada yerleştirir.
-- Kablo tavası ve tesisat katmanlarının altına dedektör konmaz; bu katmanlar artık yanlışlıkla "duvar" sayılmaz.
-- Kapsama kontrolü: her dedektörün algılama dairesi çizilir, boş kalan yerler kırmızı taranır.
-- Loop adresleme ve yangın eleman listesi (Excel).
-
-### Aydınlatma
-- Lümen yöntemiyle armatür sayısı hesabı ve otomatik düzenli yerleşim.
-- **Noktasal aydınlatma analizi** eklendi (ortalama lüks, düzgünlük, W/m²).
-- **Acil aydınlatma** yerleşimi eklendi.
-- Mevcut aydınlatmayı kontrol: ortalama lüks yeterli mi?
-
-### Arayüz
-- Panel ve şerit baştan yenilendi: daha sade, daha hızlı, okunaklı yazı tipi ve rakamlar.
-- Koyu / açık tema ve farklı panel görünümleri (kompakt, geniş, yatay şerit, kutucuk).
-
-### Kablo tavası
-- Doluluk hesabı iyileştirildi; sınır aşılırsa kırmızı uyarı ve önerilen tava genişliği.
-- Dirsek, T ve redüksiyon parçaları, bağlantı (düğüm) kontrolü.
-
-### Diğer
-- Yapay zeka asistanı: isteğinizi anlayıp doğru işlemi başlatır; sembol tanıma geliştirildi.
-- Pano yükleme cetveli: R-S-T fazları otomatik dengelenir, Excel ve çizime tablo.
-- Birçok hata düzeltmesi ve performans iyileştirmesi.
-
-## 📋 Programın başlıca özellikleri
-
-**Linye ve kablolama**
-- 5 çizim şekli: sembolden sembole, noktaya, serbest, hesapsız, otomatik bağla.
-- Her hat; pano, linye, kablo, uzunluk ve gerilim düşümü bilgisini taşır.
-- Hat bilgisi, pano/linye listesi, proje kontrolü (kesit ve gerilim uyarıları), tek hat şeması.
-
-**Metraj ve sayım**
-- Kablo metrajı (kablo cinsine göre) ve Excel çıktısı.
-- Sembol sayımı: örnek seç–bölge göster; blok olmayan semboller, yazılar ve çerçeve hesabı.
-
-**Hesaplar**
-- Gerilim düşümü (AC/DC), uygun kesit önerisi, tava doluluğu.
-
-**Montaj ve ölçülendirme**
-- Montaj ölçüsü, akıllı ölçü (uzunluk/çap/duvar), cihaz yerleştirme ve hizalama.
-
-**Keşif ve hakediş**
-- Otomatik keşif, hakediş takibi, revizyon karşılaştırma, keşif bedeli, ataşman paftası.
-
-**Program araçları ve BIM**
-- Yapay zeka asistanı, şeridi/paneli düzenleme, altlık sadeleştirme.
-- IFC olarak dışa aktarma ve Revit veri paketi (BIM).
-
-## 💬 Deneme ve lisans
-- **15 gün ücretsiz deneme.**
-- Lisans ve bilgi için iletişime geçin.
-- Kurulumdan sonra AutoCAD'i her açışınızda program yeni sürümü otomatik kontrol eder.
+- Butonların yanlış çalışması düzeltildi; kararlılık iyileştirildi
+- Yangın adresleme ve çizimde bazı hatalar giderildi (katman / eKeyNotFound)
+- Elektrik hesaplamaları bölümü eklendi
 
 ---
 
