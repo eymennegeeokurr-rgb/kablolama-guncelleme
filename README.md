@@ -16,33 +16,15 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.7.1434 — 7 Aralık 2026
+
+Çeşitli iyileştirmeler ve hata düzeltmeleri.
+
+---
+
 ## Sürüm 2026.12.7.1322 — 7 Aralık 2026
 
 Çeşitli iyileştirmeler ve hata düzeltmeleri.
-
----
-
-## Sürüm 2026.12.7.953 — 7 Aralık 2026
-
-Çeşitli iyileştirmeler ve hata düzeltmeleri.
-
----
-
-## Sürüm 2026.12.7.938 — 7 Aralık 2026
-
-Çeşitli iyileştirmeler ve hata düzeltmeleri.
-
----
-
-## Sürüm 2026.12.7.930 — 7 Aralık 2026
-
-## Bu sürümdeki yenilikler
-
-- Program simgesi eklendi: kurulum dosyasında ve "Program Ekle/Kaldır" listesinde logo görünür
-- Kurulum ekranı yenilendi; AutoCAD açıkken kuruluma başlarken projelerinizi kaydetmenizi hatırlatan uyarı eklendi
-- Kullanım kılavuzu güncellendi
-
-AutoCAD 2019 – 2027 ile çalışır.
 
 ---
 
