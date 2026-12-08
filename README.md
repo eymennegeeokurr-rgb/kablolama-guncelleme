@@ -16,6 +16,12 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.8.2131 — 8 Aralık 2026
+
+Çeşitli iyileştirmeler ve hata düzeltmeleri.
+
+---
+
 ## Sürüm 2026.12.7.1935 — 7 Aralık 2026
 
 - Butonların yanlış çalışması düzeltildi; kararlılık iyileştirildi
