@@ -16,6 +16,18 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.16.30 — 16 Aralık 2026
+
+- Duvar Hizalı Linye (KA_DUVAR_LINYE) yeniden yazıldı. Otomatik güzergâh arama (kapı bulma, duvar takibi) bazı projelerde hattı odaların içinden ya da binanın dışından dolaştırıyordu; kaldırıldı. Artık güzergâhı siz belirliyorsunuz, tekrar eden ve zahmetli kısmı program yapıyor:
+- Kullanım: 1) Panoya tıklayın. 2) Güzergâhı köşe köşe tıklayarak hatların dağılacağı yere kadar (örneğin mahal / oda önü, koridor üzerinden) çizin ve Enter'a basın. Çizim sırasında hat ORTHO gibi yatay ya da dikey uzar, köşe yalnız tıklanınca oluşur (fare titremesi hat bozmaz); G son köşeyi geri alır, nesne yakalama komut süresince kapalıdır. 3) Her linyenin prizlerini sırayla seçin: Enter sonraki linyeye geçer, hiçbir prize tıklamadan Enter hepsini çizer.
+- Demet: Bütün linyeler çizdiğiniz güzergâh boyunca 5 cm aralıkla yan yana, paralel gider; köşelerde birlikte döner. Güzergâhın sonunda (mahal önünde) her linye kendi ilk prizinin hizasında ayrılıp prize dik bağlanır. Şerit sırası, ayrılan hatlar birbirini kesmeyecek şekilde kendiliğinden seçilir (erken ayrılan dışta).
+- Atlamalar: Aynı linyedeki diğer prizlere güzergâh sonuna yakından uzağa sırayla dik açılı atlama çizilir.
+- Linye numarası: Her linyenin numarası ilk prizinin yanında daire içinde yazılır, hattan daireye kısa bir çizgiyle bağlanır; daire, diğer hatlardan uzak tarafa konur.
+- Her hat eskisi gibi seçili kablonun katmanında çizilir, kablo / pano / linye bilgisi hatta yazılır; metraj, tek hat şeması ve pano yükleme cetveli bu linyeleri görür. Sonda "Tamam / Geri al" sorulur.
+- Güncelleme bildirimi kısaldı: programdaki "yeni sürüm var" penceresinde artık en fazla 4 kısa madde görünür, kalanı "+ N iyileştirme daha" olarak özetlenir. Ayrıntılı değişiklik listesi bu sayfada (GitHub sürüm notları) durur.
+
+---
+
 ## Sürüm 2026.12.8.2131 — 8 Aralık 2026
 
 Çeşitli iyileştirmeler ve hata düzeltmeleri.
