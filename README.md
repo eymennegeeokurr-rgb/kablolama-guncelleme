@@ -16,6 +16,16 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.18.2359 — 18 Aralık 2026
+
+- Yangın kabloyla adresleme: Class-A loop (panelden çıkıp panele dönen kablo) artık doğru yönden adreslenir; son cihazdan panele dönüş boyu ayrıca gösterilir.
+- Yangın loop metrajı artık gerçek kablo boyunu verir: cihaz giriş/çıkış payı, buton-siren gibi duvar cihazlarında iniş payı, panel payı ve fire eklenir (Yangın → Ayarlar'dan değiştirilebilir).
+- Yangın adresleme: başka çizime geçince "Başlangıç no" o çizime göre ayarlanır, önceki çizimden kalmaz.
+- Yangın etiketlerinde mahal adı daha çok oda yazısından bulunur (üretim alanı, atölye, mağaza, derslik, laboratuvar, yemekhane, jeneratör/pompa/UPS odası vb.).
+- Son İşlemler listesinde "Kabloyla adresle" işlemi doğru adıyla görünür.
+
+---
+
 ## Sürüm 2026.12.16.46 — 16 Aralık 2026
 
 - Duvar Hizalı Linye: prizden prize atlamalar artık görünür. Prizin bağlantı noktası duvar çizgisinde olduğu için atlama hattı duvarın üstüne biniyor ve görünmüyordu. Hat artık duvardan 15 cm içeride, duvara paralel gider; prize 45° çapraz girer, sonraki prize de çapraz çıkarak devam eder (aradaki prizde "V" şeklinde). Demetten ilk prize inen hat da aynı şekilde çapraz bağlanır.
