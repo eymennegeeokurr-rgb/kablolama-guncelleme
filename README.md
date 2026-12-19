@@ -16,6 +16,23 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.20.117 — 20 Aralık 2026
+
+## Düzeltmeler
+
+- Küçük modül penceresinde ve küçük sonuç kartında çarpıya (✕) basınca pencere kapanmıyordu
+
+- Duvar linyesinde armatür ve cihaz gücü sıfır yazılıyordu; artık bağlı cihazlardan toplanıyor
+- Yazdır tüm projeyi tek sayfaya sığdırıyordu, yazılar okunmuyordu (Alan seç eklendi)
+- Yan yana tavada KA ve ZA genişlik etiketleri bazı kenarlarda üst üste biniyordu (KA artık hep kendi tarafında)
+- Kapalı yan yana tava döngüsünün başlangıç köşesine yanlış "ATLAMA" yazılıyordu (iki kez, üst üste)
+- Sembol sayımı başka çizime geçince önceki çizimin sayımını hatırlıyordu
+- Dedektör oda özeti küçük odalarda yan odaya taşıyordu (artık iki satır, odaya sığar)
+- Linye no yeni çizimde önceki çizimden devam ediyordu (artık o panonun en büyük no + 1)
+- Yeni çizimde ilk kez oluşturulan tava katmanları katman listesine yazılmıyordu (tava, kavşak parçası ve metraj yanlış katmana düşebiliyordu)
+
+---
+
 ## Sürüm 2026.12.18.2359 — 18 Aralık 2026
 
 - Yangın kabloyla adresleme: Class-A loop (panelden çıkıp panele dönen kablo) artık doğru yönden adreslenir; son cihazdan panele dönüş boyu ayrıca gösterilir.
