@@ -16,6 +16,35 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.20.2313 — 20 Aralık 2026
+
+## Otomatik ölçülendirme (yenilendi)
+- Şeritte tek düğme: Cihaz & Sembol bölümünde **Ölçülendir**. Sembolleri seçin (her cinsten bir tane yeter, aynı adlı kopyalar otomatik gelir): priz / anahtar / data / TV duvardan, armatür / spot / dedektör tavanda ölçülür. Okun altında: Duvardan Ayrı, Zincir, Tavan Elemanları, Ölçü Stili, Ölçüleri Sil
+- Duvar sembolleri iki modelle ölçülür: **Duvardan Ayrı** (her priz köşeden ayrı ölçü, kısa olan duvara yakın, kademeli: 73 cm, 165 cm, 270 cm; karşı duvara 1,2 m'den yakın olan o duvardan) ve **Zincir** (köşe → priz → priz → köşe; her H yüksekliği ayrı zincir, başında H etiketi). Alt alta duran farklı yükseklikteki semboller tek ölçü alır
+- Montaj yüksekliği bloktaki H bilgisinden okunur (H:110, H=110 cm, 1100 mm); boşsa tahmin edilmez, uyarılır. Blok H'yi zaten gösteriyorsa tekrar yazılmaz
+- Yeni **Ölçü Stili** penceresi (KA_OLCU_STIL): yazı boyu, yazı ve çizgi rengi, ok tipi (dolu ok, nokta, eğik çizgi) ve boyu, sembolden çıkan uzatma çizgisi, 'cm' eki, satır aralığı, duvar ölçüsü yöntemi. Çizimin DIMSTYLE'ı değişmez; ayarlar kalıcıdır
+- Tavan elemanları proje usulü aks ölçüsüyle: ölçü sembolün merkezinden geçer, her sıra ve sütun duvardan duvara tek zincir. Spotta dairenin merkezi esas alınır; sonradan eklenen dedektör / hoparlör aynı akstaki zincire katılır
+- Referanslar sahada ölçülebilir yerlerden: yalnız sembolün baktığı duvar yüzü; kapı / pencere boşluğu blok silinmiş olsa da kasalarından tanınır (köşeye dayalı kapı dahil), ölçü yan odaya geçmez; kolon ve kiriş katmanı varsa onların yüzünden ölçülür; etanj / lineer armatür duvar dibinde olsa da tavan elemanı sayılır
+- Ölçüler sembolün, başka ölçünün ya da duvarın üstüne binmeyecek yere konur; yeniden çalıştırınca tekrar konmaz, eskisi güncellenir. Uzatma çizgileri her zaman sembolden çıkar (çizimin stilinde sabit boylu uzatma açık olsa da). Ölçü bitince sonuç sayfası açılmaz, ekranda kalırsınız
+- Şeritteki karışık ölçü satırları (Yalnız yatay / düşey, Duvara göre, Montaj ölçüsü vb.) kaldırıldı; yalnız gerçekten kullanılan yöntemler kaldı
+
+## Şerit
+- Şerit 5 panelde, proje iş sırasına göre: Altlık & Hazırlık, Cihaz & Sembol Yerleşimi, Hat-Tava & Bağlantı, Mühendislik Hesapları, Metraj-Keşif & Yönetim. Büyük düğmeler açılır: basınca en sık iş, okta çeşitleri. Her bölümün kendi rengi var
+- Yeni komutlar: Altlığı Soldur (mimariyi griye çek / geri al), Birim & Ölçek (mm / cm / m + sembol ölçeği), Katman Şablonu (semboller kendi katmanına), Otomatik Etiketle (L1, L2 ... + kablo), Odaya Dizi, LISP Yöneticisi
+- Şeritten başlayan işlem bitince ana programı açmadan küçük bir sonuç penceresi çıkar (ESC ile kapanır); hesaplar küçük Hesaplamalar penceresinde açılır
+
+## Linye, pano ve tek hat
+- Çizimi programa tanıt: armatür ve buat önünde boşlukla biten hatlar linyeye bağlanıyor, kablo metrajı eksik çıkmıyor; 6BKDP gibi pano yazıları etiketten okunuyor, P4-2 gibi priz linyeleri pano sanılmıyor
+- Kontaktörden çalışan linyeler (A1k, A5k ...) tanınıyor: A1 ile A1k aynı kontaktöre girer, kontaktör toplam güce göre seçilir; cetvelde ve tek hatta KM ile gösterilir
+- Linye sigortası artık 6 A seçilmiyor: aydınlatma en az 10 A, priz en az 16 A; güç arttıkça sigorta kendiliğinden büyür
+
+## Arayüz
+- Eski panelde kalan özellikler yeni arayüze taşındı: Lisans yönetimi, bildirim listeleri, yazıya göre / blok olmayan sembol sayımı, sadece elektriği göster, ölçülecek katman seçimi, çizim kayıtlarına elle satır ekleme
+- Bildirimlerim geri geldi: gönderdiğiniz hata / öneri bildirimlerini ve cevapları Destek bölümünden görebilirsiniz
+- Sonuç listesinden bir sembole / cihaza / tavaya gidince yeri kırmızı halkayla 8 saniye işaretlenir; BIM / Revit ve Ayarlar > Program sayfaları yenilendi; Raporlar'a Yazdır / PDF; tekrar eden düğmeler kaldırıldı
+
+---
+
 ## Sürüm 2026.12.20.117 — 20 Aralık 2026
 
 ## Düzeltmeler
