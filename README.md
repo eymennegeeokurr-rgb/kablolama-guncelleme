@@ -16,6 +16,12 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.26.2354 — 26 Aralık 2026
+
+- Montaj Ölçüleri sayfası sadeleşti ve şeritle aynı oldu: Ölçülendir düğmesi (priz / anahtar duvardan, armatür / dedektör tavandan), duvar sembolleri için Duvardan Ayrı / Zincir seçimi, Tavan Elemanları, Ölçü Stili, Son ölçülendirmeyi geri al (duvar + tavan), Ölçüleri Sil. Kullanılmayan eski tavan ayarları ve ölçülecek katman seçimleri kaldırıldı; ölçü bitince sonuç sekmesine geçilmiyor.
+
+---
+
 ## Sürüm 2026.12.20.2313 — 20 Aralık 2026
 
 ## Otomatik ölçülendirme (yenilendi)
