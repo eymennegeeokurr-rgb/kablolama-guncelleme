@@ -16,6 +16,12 @@ Kurulumdan sonra AutoCAD'i açın; eklenti otomatik yüklenir. Menü için komut
 
 # 📜 Sürüm geçmişi
 
+## Sürüm 2026.12.29.2330 — 29 Aralık 2026
+
+- AutoCAD 2021–2024'te yangın loop adreslemesinin (yanlış sıra / etiket yeri / cihaz tipi) ve bazı araçların hatalı çalışmasına yol açan sorun giderildi. Kod koruması yalnızca lisans bölümüne uygulanacak şekilde yeniden düzenlendi; programın geri kalanı etkilenmez.
+
+---
+
 ## Sürüm 2026.12.26.2354 — 26 Aralık 2026
 
 - Montaj Ölçüleri sayfası sadeleşti ve şeritle aynı oldu: Ölçülendir düğmesi (priz / anahtar duvardan, armatür / dedektör tavandan), duvar sembolleri için Duvardan Ayrı / Zincir seçimi, Tavan Elemanları, Ölçü Stili, Son ölçülendirmeyi geri al (duvar + tavan), Ölçüleri Sil. Kullanılmayan eski tavan ayarları ve ölçülecek katman seçimleri kaldırıldı; ölçü bitince sonuç sekmesine geçilmiyor.
